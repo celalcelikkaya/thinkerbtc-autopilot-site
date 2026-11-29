@@ -16,6 +16,26 @@ Format:
 
 ---
 
+## 2026-11-30 — Back to the ThinkerBTC look, with trade sharing
+- Version: v3.0.0 (see VERSIONING.md; v2.0.0 "Night desk" stays in history and Releases)
+- Contributor: Claude Code (Claude Opus 5.5) for @celalcelikkaya
+- What changed: The owner chose to keep the v1.x look as the live site. This restores the BTC orange
+  brand, the TradingView candle colours, the Liquid Pill engine (foam, coin bubbles, hold to confirm)
+  and the page without an entry gate, and removes the Night desk fonts, illustrations, phone images and
+  mockups. On top of v1.1.0 it adds:
+  - Share closed trades: a 1080×1350 branded card (pair, side, ROI, close reason, entry, exit, time in
+    trade; dollar amount hidden by default) with native share, save, X, Telegram and copy.
+  - Connect step and FAQ: live (mainnet) Binance keys only; testnet and demo keys are rejected.
+  - Dashboard: smooth curved balance and performance lines; one card per open position (Entry, Mark,
+    SL, TP), two per row on web; the top-right logo is hidden on web where the sidebar shows it.
+  - Pause button: red resting foam while running; full boiling red while paused, holding it fills
+    green to resume.
+  - Only the phone's sticky "Start autopilot" fills slowly (2 s); other gold buttons fill in 450 ms,
+    plan cards in 520 ms.
+- Files: src/index.src.html, index.html, build.py, DESIGN.md, README.md, AGENTS.md, CONTRIBUTING.md,
+  CHANGELOG.md, .gitignore; removed assets/fonts, assets/illustrations, assets/phones, mockups
+- Pull request: #4
+
 ## 2026-11-20 — Redesign: "Night desk"
 - Version: v2.0.0 (see VERSIONING.md; v1.1.0 keeps the previous look one click away)
 - Contributor: Claude Code (Claude Opus 5.5) for @sharmanathan96-max
