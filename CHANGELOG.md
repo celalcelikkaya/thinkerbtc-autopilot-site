@@ -16,6 +16,13 @@ Format:
 
 ---
 
+## 2026-12-17 — Contributors named by GitHub handle
+- Version: v3.0.0 (docs only, the site is unchanged)
+- Contributor: @celalcelikkaya
+- What changed: The changelog and the contributor notes now name people only by their GitHub handle.
+- Files: CHANGELOG.md, CONTRIBUTING.md, AGENTS.md, CLAUDE.md
+- Pull request: see the pull request for this change
+
 ## 2026-11-30 — Back to the ThinkerBTC look, with trade sharing
 - Version: v3.0.0 (see VERSIONING.md; v2.0.0 "Night desk" stays in history and Releases)
 - Contributor: @celalcelikkaya
