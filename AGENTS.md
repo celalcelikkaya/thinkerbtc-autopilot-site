@@ -6,7 +6,7 @@ You are working on the ThinkerBTC Autopilot **website** (user interface only). R
 ## Required on every change
 
 1. **Log it in [CHANGELOG.md](CHANGELOG.md)**, newest entry first, in the format shown there.
-   Record the date, the agent and model, the person you work for (their GitHub handle), what
+   Record the date, the GitHub handle of the person you work for, what
    changed in plain words, and the files touched. A change without a changelog entry is not
    finished.
 2. **Write in English**: page text, comments, commits, pull requests and the changelog.
