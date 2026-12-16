@@ -14,8 +14,8 @@ Every pull request adds an entry at the top of [CHANGELOG.md](CHANGELOG.md). No 
 Each entry records:
 
 - **Date** (YYYY-MM-DD)
-- **Contributor**: your GitHub handle. If an AI agent made the change, name the agent and model
-  *and* the person who asked for it, for example `Claude Code (Claude Opus 5.5) for @someone`.
+- **Contributor**: your GitHub handle. If an AI agent made the change, use the handle of the person
+  who asked for it.
 - **What changed**: one or two plain sentences a non-developer can follow.
 - **Files**: the files you touched.
 - **Pull request**: the PR link or number.

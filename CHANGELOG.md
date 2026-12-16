@@ -8,7 +8,7 @@ Format:
 ```
 ## YYYY-MM-DD — short title
 - Version: vX.Y.Z (see VERSIONING.md)
-- Contributor: @github-handle  (AI agents: "Agent (model) for @handle")
+- Contributor: @github-handle
 - What changed: one or two plain sentences.
 - Files: list of files
 - Pull request: #number
@@ -18,7 +18,7 @@ Format:
 
 ## 2026-11-30 — Back to the ThinkerBTC look, with trade sharing
 - Version: v3.0.0 (see VERSIONING.md; v2.0.0 "Night desk" stays in history and Releases)
-- Contributor: Claude Code (Claude Opus 5.5) for @celalcelikkaya
+- Contributor: @celalcelikkaya
 - What changed: The owner chose to keep the v1.x look as the live site. This restores the BTC orange
   brand, the TradingView candle colours, the Liquid Pill engine (foam, coin bubbles, hold to confirm)
   and the page without an entry gate, and removes the Night desk fonts, illustrations, phone images and
@@ -38,7 +38,7 @@ Format:
 
 ## 2026-11-20 — Redesign: "Night desk"
 - Version: v2.0.0 (see VERSIONING.md; v1.1.0 keeps the previous look one click away)
-- Contributor: Claude Code (Claude Opus 5.5) for @sharmanathan96-max
+- Contributor: @sharmanathan96-max
 - What changed: A new look with every word of content kept. The first screen is now the headline and one
   instrument, the trade chart with its entry, SL, TP and profit lock, with the four steps beneath it as a
   ruled row that lights up as the trade moves. Sections sit on a 12-column grid with the label in the margin;
@@ -116,7 +116,7 @@ Format:
 
 ## 2026-11-20 — Responsive polish: one design from phone to desktop
 - Version: v2.0.0 (ships in the same pull request as the redesign)
-- Contributor: Claude Code (Claude Opus 5.5) for @sharmanathan96-max
+- Contributor: @sharmanathan96-max
 - What changed: Below 1080px the section links move into a menu button with a panel, so tablets no longer squeeze
   the bar and phones can reach every section. Caption grey, small gold text and small green/red figures now pass
   contrast in both themes (new `--up-ink`, `--down-ink` and `--on-acc` tokens, darker light-theme shades of the same
@@ -137,7 +137,7 @@ Format:
 
 ## 2026-11-20 — Binance settings in the Connect step
 - Version: v1.1.0
-- Contributor: Claude Code (Claude Opus 5.5) for @celalcelikkaya
+- Contributor: @celalcelikkaya
 - What changed: The Connect step now asks users to set position mode to One-way and keep USDT in the
   USDⓈ-M Futures wallet (both required), recommends Single-Asset mode, and explains that margin type
   and leverage are set by the bot. Added a matching FAQ answer. Gold buttons (Start autopilot,
@@ -148,7 +148,7 @@ Format:
 
 ## 2026-11-20 — Initial import
 - Version: v1.0.0 (the original)
-- Contributor: Claude Code (Claude Opus 5.5) for @celalcelikkaya
+- Contributor: @celalcelikkaya
 - What changed: First version of the website and the contributor documentation.
 - Files: all
 - Pull request: none (initial commit)
